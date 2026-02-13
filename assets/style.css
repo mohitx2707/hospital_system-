@@ -1,0 +1,154 @@
+/* Complete Styling for Perfect Look */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+.top-bar {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.form-section {
+    padding: 25px;
+    background: #f8f9fa;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: end;
+}
+
+input, button {
+    padding: 12px 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+input {
+    width: 200px;
+    flex: 1;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #218838;
+    transform: translateY(-1px);
+}
+
+.btn-edit { background: #007bff; }
+.btn-edit:hover { background: #0056b3; }
+.btn-del { background: #dc3545; }
+.btn-del:hover { background: #c82333; }
+.btn-cancel { background: #6c757d; }
+.btn-logout { background: #dc3545; float: right; }
+
+.message {
+    padding: 15px 20px;
+    margin: 0 25px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.table-container {
+    overflow-x: auto;
+    padding: 0 25px 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 15px;
+    background: #f8f9fa;
+    border-bottom: 3px solid #dee2e6;
+    font-weight: 600;
+    color: #495057;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.total {
+    font-weight: bold;
+    color: #28a745;
+    font-size: 18px;
+}
+
+tr:hover {
+    background: #f8f9fa;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+}
+
+#msg {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media(max-width: 768px) {
+    .form-row { flex-direction: column; }
+    .form-row input { width: 100% !important; }
+}

@@ -1,0 +1,1 @@
+Mongo Error: MongoDB\Driver\Manager::__construct() expects parameter 1 to be string, array given
